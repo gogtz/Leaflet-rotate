@@ -48,7 +48,7 @@ With minimal intrusion into Leaflet.js, it adds one Control and one Handler, fix
 | # | File | Description |
 |---|------|-------------|
 | 11 | Marker.Drag.js | Added drag handling for markers after map rotation |
-| 12 | Marker.js | Added event handling and display positioning for map rotation; added support for markers that do not rotate with the map |
+| 12 | Marker.js | Added event handling and display positioning for map rotation; <br> added support for markers that do not rotate with the map |
 
 ### Path: `/layer/tile/`
 
@@ -60,7 +60,7 @@ With minimal intrusion into Leaflet.js, it adds one Control and one Handler, fix
 
 | # | File | Description |
 |---|------|-------------|
-| 14 | Canvas.js | Added container ID to facilitate extended component handling of canvas content;<br> added touch event handling |
+| 14 | Canvas.js | Added container ID to facilitate extended component handling of canvas content; <br> added touch event handling |
 | 15 | Circle.js | Fixed path redraw offset during map zooming |
 | 16 | CircleMarker.js | Fixed path redraw offset during map zooming |
 | 17 | Polyline.js | Fixed path redraw offset during map zooming |
@@ -71,7 +71,7 @@ With minimal intrusion into Leaflet.js, it adds one Control and one Handler, fix
 
 | # | File | Description |
 |---|------|-------------|
-| 20 | Map.js | Added map rotation handling; added bearing rotation support for `flyTo`;<br> prevented `contextmenu` event from firing at the end of a drag operation;<br> added touch event listeners and forwarding |
+| 20 | Map.js | Added map rotation handling; added bearing rotation support for `flyTo`; <br> prevented `contextmenu` event from firing at the end of a drag operation; <br> added touch event listeners and forwarding |
 
 ### Path: `/map/handler/`
 
