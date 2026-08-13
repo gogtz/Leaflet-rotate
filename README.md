@@ -1,4 +1,4 @@
-# Leaflet Rotate (Enhanced)
+# Leaflet Rotate (grs2d)
 
 A patched and enhanced version based on [Leaflet rotate](https://github.com/fnicollet/Leaflet/tree/rotate-master), designed to enable map rotation on **Leaflet.js 1.9.4**.
 
